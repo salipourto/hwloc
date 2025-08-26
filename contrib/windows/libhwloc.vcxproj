@@ -166,6 +166,7 @@
       <SuppressStartupBanner>true</SuppressStartupBanner>
       <TargetMachine>MachineX64</TargetMachine>
       <LinkErrorReporting>NoErrorReport</LinkErrorReporting>
+      <AdditionalDependencies>setupapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Manifest>
       <AdditionalManifestFiles>app.manifest</AdditionalManifestFiles>
@@ -222,6 +223,7 @@
     <ClCompile Include="..\..\hwloc\topology-noos.c" />
     <ClCompile Include="..\..\hwloc\topology-synthetic.c" />
     <ClCompile Include="..\..\hwloc\topology-windows.c" />
+    <ClCompile Include="..\..\hwloc\topology-amd-windows.c" />
     <ClCompile Include="..\..\hwloc\topology-x86.c" />
     <ClCompile Include="..\..\hwloc\topology-xml-nolibxml.c" />
     <ClCompile Include="..\..\hwloc\topology-xml.c" />

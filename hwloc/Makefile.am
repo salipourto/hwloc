@@ -158,7 +158,7 @@ ldflags += -lpthread
 endif HWLOC_HAVE_HPUX
 
 if HWLOC_HAVE_WINDOWS
-sources += topology-windows.c
+sources += topology-windows.c topology-amd-windows.c
 endif HWLOC_HAVE_WINDOWS
 
 if HWLOC_HAVE_DARWIN
